@@ -1,0 +1,49 @@
+project:
+  name: aerodynamic-surrogate-ml
+  phase: 3
+  random_seed: 42
+
+paths:
+  processed_dir: data/processed
+  models_dir: models
+  metrics_dir: reports/metrics
+  figures_dir: reports/figures
+
+features:
+  targets: ["Cl", "Cd", "Cm"]
+  flow_features: ["alpha", "log10_Re", "Ncrit"]
+
+benchmark:
+  batch_size: 2048
+  warmup_epochs: 1
+  measure_epochs: 3
+
+resnet_mlp:
+  hidden_dim: 256
+  num_blocks: 4
+  dropout: 0.05
+  batch_size: 2048
+  epochs: 30
+  learning_rate: 2.0e-3
+  weight_decay: 1.0e-4
+  huber_beta: 0.5
+
+conv1d_net:
+  conv_channels: [32, 64, 96]
+  hidden_dim: 256
+  dropout: 0.05
+  batch_size: 2048
+  epochs: 25
+  learning_rate: 2.0e-3
+  weight_decay: 1.0e-4
+  huber_beta: 0.5
+
+xgboost_hybrid:
+  n_estimators: 600
+  max_depth: 9
+  learning_rate: 0.05
+  subsample: 0.85
+  colsample_bytree: 0.85
+  reg_lambda: 1.5
+  tree_method: "hist"
+  n_jobs: -1

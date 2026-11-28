@@ -1,0 +1,77 @@
+{
+  "n_active_airfoils": 818,
+  "n_clusters": 807,
+  "multi_airfoil_clusters": [
+    [
+      "a63a108c-il - NASA_AMES 63A108 MOD C AIRFOIL",
+      "ames02-il - NASA_AMES A-02 AIRFOIL"
+    ],
+    [
+      "b707d-il - BOEING 707 .54 SPAN AIRFOIL",
+      "kc135d-il - KC-135 BL351.6 AIRFOIL"
+    ],
+    [
+      "fx60100-il - FX 60-100 AIRFOIL",
+      "fx60100sm-il - FX60-100 10.0% smoothed"
+    ],
+    [
+      "fx6617a2-il - FX 66-17AII-182 AIRFOIL",
+      "fx66182-il - FX 66-182 AIRFOIL"
+    ],
+    [
+      "fx711525-il - FX 71-L-150_25 AIRFOIL",
+      "fx71l150-il - FX 71-L-150_30 AIRFOIL"
+    ],
+    [
+      "fx76100-il - WORTMANN FX 76-100",
+      "naca0010-il - NACA 0010"
+    ],
+    [
+      "giiif-il - GIII BL145 AIRFOIL",
+      "giiih-il - GIII BL207 AIRFOIL"
+    ],
+    [
+      "goe533-il - GOE 533 AIRFOIL",
+      "goe553-il - GOE 553 AIRFOIL"
+    ],
+    [
+      "hq259-il - HQ 2.5_9 AIRFOIL",
+      "hq259b-il - HQ 2.5_9 B AIRFOIL"
+    ],
+    [
+      "j5012-il - J5012   12%",
+      "m3-il - NACA M3 AIRFOIL"
+    ],
+    [
+      "n63010a-il - NACA 63A010 AIRFOIL",
+      "naca64a010-il - NACA 64A-010 10.0%"
+    ]
+  ],
+  "split_counts": {
+    "train": {
+      "airfoils": 571,
+      "clusters": 563,
+      "core_rows": 534339,
+      "ood_rows": 3230,
+      "thickness_mean": 0.12395905817511917,
+      "camber_mean": 0.03394958025697713
+    },
+    "val": {
+      "airfoils": 123,
+      "clusters": 122,
+      "core_rows": 114207,
+      "ood_rows": 49,
+      "thickness_mean": 0.12327217886500054,
+      "camber_mean": 0.03404226077687128
+    },
+    "test": {
+      "airfoils": 124,
+      "clusters": 122,
+      "core_rows": 116717,
+      "ood_rows": 0,
+      "thickness_mean": 0.12112089032711049,
+      "camber_mean": 0.031729091074138384
+    }
+  },
+  "zero_leakage_verified": true
+}

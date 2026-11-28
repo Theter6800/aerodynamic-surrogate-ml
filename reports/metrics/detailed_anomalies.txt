@@ -1,0 +1,83 @@
+=== ZERO-POLAR AIRFOILS ===
+                                                                                           file_name                                                                                    airfoil_name
+                                                                dsma523a-il - DSMA-523A AIRFOIL.json                                                                 dsma523a-il - DSMA-523A AIRFOIL
+                                                                 fx3-il - WORTMANN FX 3 AIRFOIL.json                                                                  fx3-il - WORTMANN FX 3 AIRFOIL
+                                                                 fx63147-il - FX 63-147 AIRFOIL.json                                                                  fx63147-il - FX 63-147 AIRFOIL
+                                                        kenmar-il - KENNEDY AND MARSDEN AIRFOIL.json                                                         kenmar-il - KENNEDY AND MARSDEN AIRFOIL
+                                                             la203a-il - DOUGLAS LA203A AIRFOIL.json                                                              la203a-il - DOUGLAS LA203A AIRFOIL
+prandtl-d-root-ns - Prandtl-D root - NASA Preliminary Research Aerodynamic Design To Lower Drag.json prandtl-d-root-ns - Prandtl-D root - NASA Preliminary Research Aerodynamic Design To Lower Drag
+                           ua79sfm-il - UNIVERSITY OF ALBERTA UA 79-SF-187 AIRFOIL MAIN ELEMENT.json                            ua79sfm-il - UNIVERSITY OF ALBERTA UA 79-SF-187 AIRFOIL MAIN ELEMENT
+
+=== RE x NCRIT COUNTS ===
+                 records  airfoils
+Re        Ncrit                   
+50000.0   1.0        337         4
+          5.0      71134       811
+          9.0      61031       816
+100000.0  1.0        388         4
+          5.0      76816       811
+          9.0      67272       816
+200000.0  0.0         24         1
+          1.0        413         4
+          5.0      81141       809
+          9.0      72613       817
+231000.0  9.0        100         1
+500000.0  0.0        115         3
+          1.0        451         4
+          5.0      86119       808
+          9.0      76579       815
+1000000.0 0.0         31         1
+          1.0        437         4
+          5.0      91248       805
+          9.0      81310       812
+2000000.0 9.0        510         4
+5000000.0 9.0        473         4
+
+=== NEGATIVE Cdp COUNT ===
+Count: 2
+                  airfoil_name        Re  Ncrit  alpha      Cl      Cd      Cdp      Cm
+fx61163-il - FX 61-163 AIRFOIL 1000000.0    0.0  -8.00 -0.4116 0.00515 -0.00051 -0.0843
+fx61163-il - FX 61-163 AIRFOIL 1000000.0    0.0  -7.75 -0.3896 0.00466 -0.00108 -0.0840
+
+=== EXTREME Cd (>0.5) AND TOP 5 Cd ===
+               airfoil_name        Re  Ncrit  alpha     Cl      Cd     Cdp      Cm
+goe10k-il - GOE 10K AIRFOIL 1000000.0    9.0   3.75 2.1728 0.59188 0.59038 -0.5010
+fx79w660a-il - FX 79-W-660A   50000.0    9.0  11.50 0.2499 0.31944 0.30829 -0.0085
+fx79w660a-il - FX 79-W-660A   50000.0    9.0   9.50 0.2703 0.31839 0.30727 -0.0174
+fx79w660a-il - FX 79-W-660A   50000.0    9.0   1.00 0.0713 0.31342 0.30217  0.0044
+fx79w660a-il - FX 79-W-660A   50000.0    9.0   5.25 0.1831 0.31337 0.30214 -0.0061
+fx79w660a-il - FX 79-W-660A   50000.0    9.0   9.75 0.2343 0.31059 0.29950 -0.0109
+fx79w660a-il - FX 79-W-660A   50000.0    9.0   9.00 0.2141 0.31042 0.29932 -0.0069
+fx79w660a-il - FX 79-W-660A   50000.0    9.0   3.00 0.1445 0.31025 0.29901 -0.0047
+fx79w660a-il - FX 79-W-660A   50000.0    9.0  12.00 0.2113 0.30968 0.29858 -0.0019
+fx79w660a-il - FX 79-W-660A   50000.0    9.0  13.25 0.2162 0.30786 0.29670  0.0016
+
+=== THICKEST & THINNEST AIRFOILS ===
+Thickest 5:
+                                          airfoil_name  max_thickness_c  max_camber_c        te_gap  is_malformed
+                           fx79w660a-il - FX 79-W-660A         0.664268      0.023190  8.476000e-02         False
+                           ah93w480b-il - AH 93-W-480B         0.478422      0.033589  2.339200e-01         False
+                    e863-il - EPPLER 863 STRUT AIRFOIL         0.357268      0.000000  1.400000e-02         False
+                           goe570-il - GOE 570 AIRFOIL         0.336992      0.096817 -5.389247e-20         False
+griffith30symsuction-il - Griffith 30% Suction Airfoil         0.305700      0.000000  2.000000e-03         False
+Thinnest 5:
+                               airfoil_name  max_thickness_c  max_camber_c        te_gap  is_malformed
+       sc20402-il - NASA SC(2)-0402 AIRFOIL         0.019950     -0.004550  1.900000e-03         False
+               e379-il - EPPLER 379 AIRFOIL         0.022351      0.080098 -3.542980e-20         False
+               e376-il - EPPLER 376 AIRFOIL         0.024735      0.089343 -1.327195e-19         False
+goe417a-il - GOE 417A (GEW. PLATTE) AIRFOIL         0.032309      0.058990  3.980525e-18         False
+   e377m-il - EPPLER 377 (MODIFIED) AIRFOIL         0.037843      0.091282  6.559211e-20         False
+
+=== LARGE POLAR JUMPS (|dCl/dalpha| > 1.5 per step or |dCd| > 0.1) ===
+Jump events (step <= 1 deg): 50 across 42 airfoils
+                   airfoil_name        Re  Ncrit  alpha  dalpha     dCl      dCd     dCm
+                 ag35-il - AG35 1000000.0    5.0 -12.75    1.00 -0.3391 -0.10623 -0.0701
+         ah80136-il - AH 80-136 1000000.0    5.0 -11.00    1.00 -0.4070 -0.10939 -0.0536
+    ah93w480b-il - AH 93-W-480B  100000.0    9.0  17.00    0.25 -1.2911  0.14703  0.0348
+  arad10-il - ARA-D 10% AIRFOIL  100000.0    9.0  14.25    0.25 -0.3810  0.10003 -0.0565
+  arad20-il - ARA-D 20% AIRFOIL  200000.0    9.0  16.50    0.50 -0.5693  0.11779 -0.0554
+ e1210-il - EPPLER 1210 AIRFOIL  200000.0    9.0  17.25    0.25 -0.8198  0.11838 -0.0595
+e1212-il - EPPLER E1212 AIRFOIL  200000.0    9.0  16.50    0.25 -0.6317  0.10382 -0.0484
+ e1213-il - EPPLER 1213 AIRFOIL  200000.0    9.0  16.75    0.25 -0.8543  0.11524 -0.0624
+   e332-il - EPPLER 332 AIRFOIL 1000000.0    9.0  -3.00    0.25  0.1790  0.15118  0.0009
+   e332-il - EPPLER 332 AIRFOIL 1000000.0    9.0  -2.75    0.25 -0.1278 -0.15774  0.0020

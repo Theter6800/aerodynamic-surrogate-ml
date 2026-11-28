@@ -1,0 +1,211 @@
+{
+  "archive_directory_structure": {
+    "subdirectories": [
+      "json"
+    ],
+    "total_files": 825,
+    "file_extension_counts": {
+      ".json": 825
+    },
+    "total_uncompressed_bytes": 5993899498
+  },
+  "counts": {
+    "json_files_total": 825,
+    "json_files_parsed": 825,
+    "parse_errors": 0,
+    "unique_airfoil_names": 825,
+    "duplicate_airfoil_names": 0,
+    "airfoils_with_zero_polars": 7,
+    "airfoils_missing_coords": 0,
+    "total_aerodynamic_records": 768542,
+    "unique_re_values": 8,
+    "re_values": [
+      50000.0,
+      100000.0,
+      200000.0,
+      231000.0,
+      500000.0,
+      1000000.0,
+      2000000.0,
+      5000000.0
+    ],
+    "unique_ncrit_values": 4,
+    "ncrit_values": [
+      0.0,
+      1.0,
+      5.0,
+      9.0
+    ],
+    "unique_flow_regimes_re_ncrit": 21,
+    "unique_re_ncrit_alpha_combinations": 2879
+  },
+  "schema_and_variables": {
+    "top_level_keys_file_counts": {
+      "name": 825,
+      "polars": 825,
+      "xps": 825,
+      "xss": 825,
+      "yps": 825,
+      "yss": 825
+    },
+    "polar_keys_file_counts": {
+      "Cd": 818,
+      "Cdp": 818,
+      "Cl": 818,
+      "Cm": 818,
+      "Cp_ps": 818,
+      "Cp_ss": 818,
+      "Ncrit": 818,
+      "Re": 818,
+      "alpha": 818,
+      "alpha_max": 818,
+      "alpha_min": 818,
+      "alpha_step": 818
+    },
+    "mach_available": false,
+    "cp_available": true,
+    "cdp_available": true
+  },
+  "geometry_point_counts": {
+    "n_xss_unique": [
+      100
+    ],
+    "n_yss_unique": [
+      100
+    ],
+    "n_xps_unique": [
+      100
+    ],
+    "n_yps_unique": [
+      100
+    ],
+    "coord_non_finite_total": 0
+  },
+  "cp_point_counts": {
+    "cp_missing_records": 0,
+    "cp_non_finite_records": 0,
+    "cp_ss_lengths_observed": [
+      100
+    ],
+    "cp_ps_lengths_observed": [
+      100
+    ]
+  },
+  "variable_ranges": {
+    "alpha": {
+      "count_valid": 768542,
+      "count_missing_or_nan": 0,
+      "count_inf": 0,
+      "min": -19.75,
+      "p01": -16.0,
+      "median": 2.0,
+      "mean": 2.087602889627372,
+      "p99": 18.0,
+      "max": 24.25,
+      "n_unique": 177
+    },
+    "Cl": {
+      "count_valid": 768542,
+      "count_missing_or_nan": 0,
+      "count_inf": 0,
+      "min": -2.2899,
+      "p01": -1.1588,
+      "median": 0.5166,
+      "mean": 0.44399455462421034,
+      "p99": 1.7443,
+      "max": 2.5113,
+      "n_unique": 35074
+    },
+    "Cd": {
+      "count_valid": 768542,
+      "count_missing_or_nan": 0,
+      "count_inf": 0,
+      "min": 0.00265,
+      "p01": 0.00598,
+      "median": 0.02397,
+      "mean": 0.035393895675187574,
+      "p99": 0.13427,
+      "max": 0.59188,
+      "n_unique": 17334
+    },
+    "Cdp": {
+      "count_valid": 768542,
+      "count_missing_or_nan": 0,
+      "count_inf": 0,
+      "min": -0.00108,
+      "p01": 0.00123,
+      "median": 0.01599,
+      "mean": 0.028454560167173685,
+      "p99": 0.12811,
+      "max": 0.59038,
+      "n_unique": 17058
+    },
+    "Cm": {
+      "count_valid": 768542,
+      "count_missing_or_nan": 0,
+      "count_inf": 0,
+      "min": -0.501,
+      "p01": -0.2044,
+      "median": -0.0467,
+      "mean": -0.05246417983662569,
+      "p99": 0.0424,
+      "max": 0.278,
+      "n_unique": 4128
+    },
+    "Re": {
+      "count_valid": 768542,
+      "count_missing_or_nan": 0,
+      "count_inf": 0,
+      "min": 50000.0,
+      "p01": 50000.0,
+      "median": 200000.0,
+      "mean": 403331.24279479845,
+      "p99": 1000000.0,
+      "max": 5000000.0,
+      "n_unique": 8
+    },
+    "Ncrit": {
+      "count_valid": 768542,
+      "count_missing_or_nan": 0,
+      "count_inf": 0,
+      "min": 0.0,
+      "p01": 5.0,
+      "median": 5.0,
+      "mean": 6.861444137080341,
+      "p99": 9.0,
+      "max": 9.0,
+      "n_unique": 4
+    }
+  },
+  "duplicates_and_anomalies": {
+    "duplicate_airfoil_re_ncrit_alpha": 0,
+    "exact_duplicate_polar_rows": 0,
+    "anomaly_counts": {
+      "has_invalid_scalar": 0,
+      "flag_non_positive_cd": 0,
+      "flag_extreme_cl": 0,
+      "flag_extreme_cd": 1,
+      "flag_extreme_cm": 0,
+      "flag_cdp_gt_cd": 0,
+      "flag_non_positive_re": 0
+    }
+  },
+  "parse_errors": [],
+  "sample_airfoil_names": [
+    "2032c-il - 20-32C AIRFOIL",
+    "a18-il - A18 (original)",
+    "a63a108c-il - NASA_AMES 63A108 MOD C AIRFOIL",
+    "ag04-il - AG04",
+    "ag09-il - AG09",
+    "ag11-il - AG11",
+    "ag13-il - AG13",
+    "ag16-il - AG16",
+    "ag18-il - AG18",
+    "ag24-il - AG24 Bubble Dancer DLG by Mark Drela",
+    "ag26-il - AG26 Bubble Dancer DLG by Mark Drela",
+    "ag35-il - AG35",
+    "ag37-il - AG37",
+    "ag44ct02r-il - AG44ct -02f",
+    "ag45c03-il - AG45c -03f"
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "n_airfoils_validated": 825,
+  "n_validation_errors": 0,
+  "validation_errors": [],
+  "checks": {
+    "ss_strictly_increasing_count": 825,
+    "ps_strictly_increasing_count": 825,
+    "chord_normalized_count": 825,
+    "upper_above_lower_count": 825,
+    "has_surface_crossing_count": 1,
+    "total_duplicate_points_ss": 0,
+    "total_duplicate_points_ps": 0,
+    "malformed_count": 1
+  },
+  "malformed_airfoils": [
+    {
+      "airfoil_name": "ua79sfm-il - UNIVERSITY OF ALBERTA UA 79-SF-187 AIRFOIL MAIN ELEMENT",
+      "chord": 1.0,
+      "min_interior_thickness": -0.01449474699684809,
+      "te_gap": -0.04741808100413569,
+      "max_thickness_c": 0.18788914813096017
+    }
+  ],
+  "surface_crossing_airfoils": [
+    {
+      "airfoil_name": "ua79sfm-il - UNIVERSITY OF ALBERTA UA 79-SF-187 AIRFOIL MAIN ELEMENT",
+      "min_interior_thickness": -0.01449474699684809,
+      "te_gap": -0.04741808100413569,
+      "max_thickness_c": 0.18788914813096017
+    }
+  ],
+  "descriptor_ranges": {
+    "chord": {
+      "min": 1.0,
+      "median": 1.0,
+      "max": 1.0
+    },
+    "le_gap": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.021699929081446412
+    },
+    "te_gap": {
+      "min": -0.04741808100413569,
+      "median": 2.337810934421869e-19,
+      "max": 0.23392000000000002
+    },
+    "max_thickness_c": {
+      "min": 0.019950000000000002,
+      "median": 0.11951814940442046,
+      "max": 0.6642680238415564
+    },
+    "x_max_thickness_c": {
+      "min": 0.030303030303030304,
+      "median": 0.30303030303030304,
+      "max": 0.595959595959596
+    },
+    "max_camber_c": {
+      "min": -0.04505,
+      "median": 0.03197466353639133,
+      "max": 0.16034268750902453
+    },
+    "x_max_camber_c": {
+      "min": 0.0,
+      "median": 0.4040404040404041,
+      "max": 1.0
+    }
+  },
+  "duplicate_geometries": {
+    "n_airfoils_checked": 825,
+    "vector_dim": 200,
+    "exact_duplicate_groups": [],
+    "n_exact_duplicate_groups": 0,
+    "near_duplicate_threshold_rms": 0.001,
+    "n_near_duplicate_pairs": 11,
+    "near_duplicate_pairs": [
+      {
+        "airfoil_a": "a63a108c-il - NASA_AMES 63A108 MOD C AIRFOIL",
+        "airfoil_b": "ames02-il - NASA_AMES A-02 AIRFOIL",
+        "rms_y_diff": 1.1468017093529846e-05,
+        "max_abs_y_diff": 5.016175334783199e-05
+      },
+      {
+        "airfoil_a": "fx60100-il - FX 60-100 AIRFOIL",
+        "airfoil_b": "fx60100sm-il - FX60-100 10.0% smoothed",
+        "rms_y_diff": 0.00022585370419109973,
+        "max_abs_y_diff": 0.00142
+      },
+      {
+        "airfoil_a": "fx6617a2-il - FX 66-17AII-182 AIRFOIL",
+        "airfoil_b": "fx66182-il - FX 66-182 AIRFOIL",
+        "rms_y_diff": 0.0002306762211748205,
+        "max_abs_y_diff": 0.0013571217509910822
+      },
+      {
+        "airfoil_a": "b707d-il - BOEING 707 .54 SPAN AIRFOIL",
+        "airfoil_b": "kc135d-il - KC-135 BL351.6 AIRFOIL",
+        "rms_y_diff": 0.00026660785273056653,
+        "max_abs_y_diff": 0.003
+      },
+      {
+        "airfoil_a": "goe533-il - GOE 533 AIRFOIL",
+        "airfoil_b": "goe553-il - GOE 553 AIRFOIL",
+        "rms_y_diff": 0.00041664693466640293,
+        "max_abs_y_diff": 0.0014326862778102217
+      },
+      {
+        "airfoil_a": "fx711525-il - FX 71-L-150_25 AIRFOIL",
+        "airfoil_b": "fx71l150-il - FX 71-L-150_30 AIRFOIL",
+        "rms_y_diff": 0.000606818441458331,
+        "max_abs_y_diff": 0.0016404375048047412
+      },
+      {
+        "airfoil_a": "giiif-il - GIII BL145 AIRFOIL",
+        "airfoil_b": "giiih-il - GIII BL207 AIRFOIL",
+        "rms_y_diff": 0.0006608497909215055,
+        "max_abs_y_diff": 0.001544830076007371
+      },
+      {
+        "airfoil_a": "j5012-il - J5012   12%",
+        "airfoil_b": "m3-il - NACA M3 AIRFOIL",
+        "rms_y_diff": 0.0007690974024309921,
+        "max_abs_y_diff": 0.002
+      },
+      {
+        "airfoil_a": "n63010a-il - NACA 63A010 AIRFOIL",
+        "airfoil_b": "naca64a010-il - NACA 64A-010 10.0%",
+        "rms_y_diff": 0.0007717029457172703,
+        "max_abs_y_diff": 0.0013413430645630789
+      },
+      {
+        "airfoil_a": "fx76100-il - WORTMANN FX 76-100",
+        "airfoil_b": "naca0010-il - NACA 0010",
+        "rms_y_diff": 0.0008422849442991532,
+        "max_abs_y_diff": 0.002069643682944891
+      },
+      {
+        "airfoil_a": "hq259-il - HQ 2.5_9 AIRFOIL",
+        "airfoil_b": "hq259b-il - HQ 2.5_9 B AIRFOIL",
+        "rms_y_diff": 0.0009015284738751947,
+        "max_abs_y_diff": 0.003051512991278236
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "dataset_name": "NASA Airfoil Learning Dataset",
+  "repo_url": "https://github.com/nasa/airfoil-learning",
+  "source_url": "https://nasa-public-data.s3.amazonaws.com/plot3d_utilities/airfoil-learning-dataset.zip",
+  "license": "NASA Open Source Agreement v1.3 (NASA-1.3)",
+  "acquired_at_utc": "2026-11-27T09:01:14.996130+00:00",
+  "remote_metadata": {
+    "url": "https://nasa-public-data.s3.amazonaws.com/plot3d_utilities/airfoil-learning-dataset.zip",
+    "status": 200,
+    "content_length_bytes": 1569105133,
+    "accept_ranges": "bytes",
+    "last_modified": "Thu, 03 Feb 2022 22:53:43 GMT",
+    "etag": "\"1396181b41e9c3c72ceb8059189c38db-92\""
+  },
+  "archive_relative_path": "data/raw/airfoil-learning-dataset.zip",
+  "archive_size_bytes": 1569105133,
+  "archive_sha256": "6c052006c8002c6852c4e118c85dcc8a1676d1645f47153efbcda5a761b11e39",
+  "extracted_relative_dir": "data/raw/extracted",
+  "extraction_stats": {
+    "total_members": 825,
+    "file_members": 825,
+    "total_uncompressed_bytes": 5993899498,
+    "already_extracted": false
+  },
+  "disk_free_after_bytes": 2169769984
+}
